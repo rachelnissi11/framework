@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Table with Colors </title>
+</head>
+<body>
+<table border="1" width="100%" height="100%">
+  <tr>
+    <!-- Student Data -->
+    <td width="40%" valign="top" align="center">
+      <h3>Student Data</h3>
+      <table border="1" width="100%">
+        <tr>
+          <th bgcolor="red">ID</th>
+          <th bgcolor="green">Name</th>
+          <th bgcolor="blue">Marks</th>
+        </tr>
+        <tr>
+          <td bgcolor="yellow">1</td>
+          <td bgcolor="orange">Rachel</td>
+          <td bgcolor="pink">85</td>
+        </tr>
+        <tr>
+          <td bgcolor="cyan">2</td>
+          <td bgcolor="violet">Sruja</td>
+          <td bgcolor="lime">92</td>
+        </tr>
+        <tr>
+          <td bgcolor="lightblue">3</td>
+          <td bgcolor="lightgreen">Vidhya</td>
+          <td bgcolor="lightcoral">78</td>
+        </tr>
+        <tr>
+          <td bgcolor="magenta">4</td>
+          <td bgcolor="khaki">Fathima</td>
+          <td bgcolor="plum">88</td>
+        </tr>
+        <tr>
+          <td bgcolor="gold">5</td>
+          <td bgcolor="aqua">Susanna</td>
+          <td bgcolor="salmon">95</td>
+        </tr>
+      </table>
+    </td>
+    <td width="60%" valign="top" align="center">
+      <h3>Choose Action</h3>
+      <button onclick="document.getElementById('b3').srcdoc='<img src=\'C:/Users/Rachel/Pictures/myphoto.jpg\'>'">Show Photo</button>
+      <button onclick="document.getElementById('b4').srcdoc='<a href=\'https://chat.openai.com\'>ChatGPT</a>'">Show Link</button>
+
+     <table border="1" width="100%">
+  <tr>
+    <td width="50%">
+      <iframe id="b3" width="100%" height="100"></iframe>
+    </td>
+    <td width="50%">
+      <iframe id="b4" width="100%" height="100"></iframe>
+    </td>
+  </tr>
+</table>
+
+      <h3>Scrolling Images</h3>
+      <marquee direction="up" height="100"><img src="C:/Users/Rachel/Downloads/images.jpg" height="80"></marquee>
+      <marquee direction="down" height="100"><img src="C:/Users/Rachel/Downloads/images.jpg" height="80"></marquee>
+      <marquee direction="left"><img src="C:/Users/Rachel/Downloads/images.jpg" height="80"></marquee>
+      <marquee direction="right"><img src="C:/Users/Rachel/Downloads/images.jpg" height="80"></marquee>
+    </td>
+  </tr>
+</table>
+</body>
+</html>

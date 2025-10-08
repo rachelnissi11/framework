@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Custom Layout with Colors</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      width: 100%;
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      height: 100%;
+    }
+    td, th {
+      border: 1px solid black;
+      vertical-align: top;
+      text-align: center;
+      padding: 10px;
+    }
+
+    /* Unique colors for each cell (row x column) */
+    .r1c1 { background-color: yellow; }
+    .r1c2 { background-color: lightgreen; }
+    .r1c3 { background-color: lightblue; }
+
+    .r2c1 { background-color: orange; }
+    .r2c2 { background-color: pink; }
+    .r2c3 { background-color: violet; }
+
+    .r3c1 { background-color: cyan; }
+    .r3c2 { background-color: khaki; }
+    .r3c3 { background-color: plum; }
+
+    .r4c1 { background-color: lightcoral; }
+    .r4c2 { background-color: gold; }
+    .r4c3 { background-color: mediumseagreen; }
+
+    .r5c1 { background-color: lightgray; }
+    .r5c2 { background-color: salmon; }
+    .r5c3 { background-color: turquoise; }
+
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+    marquee img {
+      height: 100px;
+    }
+  </style>
+</head>
+<body>
+  <table>
+    <tr style="height:100%">
+      <!-- Left side: Student Data -->
+      <td style="width:40%">
+        <h3>Student Data</h3>
+        <table border="1" width="100%">
+          <tr>
+            <th class="r1c1">ID</th>
+            <th class="r1c2">Name</th>
+            <th class="r1c3">Marks</th>
+          </tr>
+          <tr>
+            <td class="r2c1">1</td>
+            <td class="r2c2">Rachel</td>
+            <td class="r2c3">85</td>
+          </tr>
+          <tr>
+            <td class="r3c1">2</td>
+            <td class="r3c2">Sruja</td>
+            <td class="r3c3">92</td>
+          </tr>
+          <tr>
+            <td class="r4c1">3</td>
+            <td class="r4c2">Vidhya</td>
+            <td class="r4c3">78</td>
+          </tr>
+          <tr>
+            <td class="r5c1">4</td>
+            <td class="r5c2">Fathima</td>
+            <td class="r5c3">88</td>
+          </tr>
+        </table>
+      </td>
+
+      <!-- Right side: divided into 4 blocks -->
+      <td style="width:60%">
+        <table style="height:100%; width:100%">
+          <tr style="height:25%">
+            <!-- Block 2.1 -->
+            <td colspan="2">
+              <h3>Choose Action</h3>
+              <button onclick="document.getElementById('block3').srcdoc='<img src=\'C:/Users/Rachel/Pictures/myphoto.jpg\' width=\'100%\'>'">Show My Photo in Block 3</button>
+              <button onclick="document.getElementById('block4').srcdoc='<a href=\'https://chat.openai.com\' target=\'_blank\'>Go to ChatGPT</a>'">Show Link in Block 4</button>
+            </td>
+          </tr>
+          <tr style="height:35%">
+            <!-- Block 2.2 -->
+            <td style="width:50%">
+              <iframe id="block3"></iframe>
+            </td>
+            <!-- Block 2.3 -->
+            <td style="width:50%">
+              <iframe id="block4"></iframe>
+            </td>
+          </tr>
+          <tr style="height:40%">
+            <!-- Block 2.4 -->
+            <td colspan="2">
+              <h3>Scrolling Images</h3>
+              <marquee behavior="scroll" direction="up" height="120">
+                <img src="C:\Users\Rachel\Downloads\images.jpg" alt="Up">
+              </marquee>
+              <marquee behavior="scroll" direction="down" height="120">
+                <img src="C:\Users\Rachel\Downloads\images.jpg" alt="Down">
+              </marquee>
+              <marquee behavior="scroll" direction="left">
+                <img src="C:\Users\Rachel\Downloads\images.jpg" alt="Left">
+              </marquee>
+              <marquee behavior="scroll" direction="right">
+                <img src="C:\Users\Rachel\Downloads\images.jpg" alt="Right">
+              </marquee>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

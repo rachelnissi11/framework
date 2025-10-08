@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Course Registration</title>
+</head>
+<body bgcolor="#e6f7ff" text="#003366">
+
+  <center>
+    <h2 style="color:#003366;">📝 Student Registration Form</h2>
+
+    <form action="materials.html" method="get" 
+          style="background-color:#fff8dc; padding:20px; border:3px solid #003366; width:380px; border-radius:10px;">
+      
+      <b>Student Name:</b><br>
+      <input type="text" name="name" required><br><br>
+
+      <b>Department:</b><br>
+      <input type="text" name="department" required><br><br>
+
+      <b>Registration No:</b><br>
+      <input type="text" name="regno" required><br><br>
+
+      <b>Course:</b><br>
+      <select id="course" name="course" required>
+        <option value="">--Select--</option>
+        <option value="English">English</option>
+        <option value="ComputerGraphics">Computer Graphics</option>
+        <option value="DataScience">Data Science</option>
+        <option value="DBMS">DBMS</option>
+        <option value="EthicalHacking">Ethical Hacking</option>
+        <option value="ML">ML</option>
+        <option value="AI">AI</option>
+        <option value="DataStructures">Data Structures</option>
+      </select><br><br>
+
+      <input type="submit" value="Register" 
+             style="background-color:#003366; color:white; padding:8px 15px; border-radius:5px; border:none;">
+    </form>
+  </center>
+
+</body>
+</html>
